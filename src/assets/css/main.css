@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E9E5DB;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+}
+
+nav {
+    background-color: #472820;
+    border-radius: 2rem;
+}
+
+footer {
+    background-color: #472820;
+    color: #FFFFFF;
+    padding: 5rem;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('fonts/Montserrat-Regular.woff2') format('woff2'),
+         url('fonts/Montserrat-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.botao_enviar {
+    align-self: flex-start;
+    padding: 0.7rem 1.5rem;
+    background-color: #472820;
+    color: #F6F4E9;
+    border: none;
+    border-radius: 2rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao_enviar:hover {
+    background-color: #654034;
+}
