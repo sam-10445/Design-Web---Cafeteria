@@ -57,6 +57,17 @@ const formulario = ref({
     email: '',
     descricao: ''
 })
+
+//pra limpar o formulário:
+const limparFormulario = () => {
+    formulario.value = {
+        nome: '',
+        endereco: '',
+        email: '',
+        descricao: ''
+    }
+}
+
 </script>
 
 <template>
@@ -104,7 +115,7 @@ const formulario = ref({
 
         <section class="secao_encomenda">
 
-            <form class="formulario" @submit.prevent>
+            <form class="formulario" @submit.prevent="limparFormulario">
 
                 <div class="campo">
                     <label for="nome">Nome Completo</label>

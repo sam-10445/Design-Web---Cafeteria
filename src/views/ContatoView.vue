@@ -36,8 +36,8 @@ import cafe_contato from '@/images/cafe_contato.png'
                     width="600" 
                     height="450" 
                     style="border:0;" 
-                    allowfullscreen="" l
-                    oading="lazy" 
+                    allowfullscreen=""
+                    loading="lazy" 
                     referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
             </div>
