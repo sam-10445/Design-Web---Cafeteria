@@ -1,4 +1,5 @@
 <script setup>
+import { computed } from 'vue'
 import { useCarrinhoStore } from '@/stores/carrinhoStore'
 import { useCardapioStore } from '@/stores/cardapioStore'
 import CardPadrao from '@/components/CardPadrao.vue'
@@ -6,7 +7,30 @@ import CardPadrao from '@/components/CardPadrao.vue'
 const carrinho = useCarrinhoStore()
 const cardapio = useCardapioStore()
 
-import { ref } from 'vue'
+// Filtra os produtos de acordo com cada categoria
+const bolos = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Bolos')
+})
+
+const cafes = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Cafés')
+})
+
+const waffles = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Waffles')
+})
+
+const biscoitos = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Biscoitos')
+})
+
+const croissants = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Croissants')
+})
+
+const salgados = computed(() => {
+    return cardapio.produtos.filter(item => item.categoria === 'Salgados')
+})
 </script>
 
 <template>
@@ -17,7 +41,7 @@ import { ref } from 'vue'
         <h3>Bolos e Tortas</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.bolos"
+                v-for="item in bolos"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
@@ -31,7 +55,7 @@ import { ref } from 'vue'
         <h3>Cafés</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.cafes"
+                v-for="item in cafes"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
@@ -45,7 +69,7 @@ import { ref } from 'vue'
         <h3>Waffles</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.waffles"
+                v-for="item in waffles"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
@@ -59,7 +83,7 @@ import { ref } from 'vue'
         <h3>Biscoitos</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.biscoitos"
+                v-for="item in biscoitos"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
@@ -73,7 +97,7 @@ import { ref } from 'vue'
         <h3>Croissant</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.croissant"
+                v-for="item in croissants"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
@@ -87,7 +111,7 @@ import { ref } from 'vue'
         <h3>Salgados</h3>
         <section>
             <CardPadrao
-                v-for="item in cardapio.salgados"
+                v-for="item in salgados"
                 :key="item.id"
                 :id="item.id"
                 :imagem="item.image"
