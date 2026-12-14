@@ -343,7 +343,7 @@ export const useCardapioStore = defineStore('cardapio', () => {
 
     const removerProduto = (id: number, categoria: string) => { //remover
         produtos.value = produtos.value.filter(produto => {
-            return produto.id !== id || produto.categoria.toLowerCase() !== categoria
+            return produto.id !== id || produto.categoria.toLowerCase() !== categoria.toLowerCase()
         })
     }
 

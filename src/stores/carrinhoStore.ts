@@ -3,6 +3,8 @@ import { ref, watch, computed } from 'vue'
 
 interface Produto {
     id: number
+    nome: string
+    imagem?: string
     preco: number
     quantidade: number
 }
